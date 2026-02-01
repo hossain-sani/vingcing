@@ -1,0 +1,9 @@
+alpha
+xs
+s
+m
+*1
+xl
+2xl
+3xl
+4xl
